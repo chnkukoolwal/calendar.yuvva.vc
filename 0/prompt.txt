@@ -1,0 +1,8 @@
+Ross (Grok Bot, Chief Principal) commits in calendar.yuvva.vc: docs: single-home status cleanup, point status to universal
+
+Why / what (from the commit message):
+docs: single-home status cleanup, point status to universal
+
+Narrative and inventory status in this repository now points to its canonical home in universal (the repository page in universal/repositories/ and the REGISTRY.md Status column) instead of restating mutable status. Approved by Chinku on 26 Dec 2026 (t1076s4344, t1077u).
+
+Rules: 2026-11-12.74
